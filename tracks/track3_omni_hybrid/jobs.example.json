@@ -1,0 +1,38 @@
+[
+  {
+    "prompt": "Continuous tracking shot from the first frame to the final frame. The cyan CAD wireframe pelican pedals left-to-right; a torn-paper seam sweeps across the frame, transforming both the drafting grid and the wireframe pelican into the hand-inked 2D watercolor sketchbook illustration.",
+    "first_frame": "tracks/track3_omni_hybrid/keyframes/K0_blueprint.jpg",
+    "last_frame": "tracks/track3_omni_hybrid/keyframes/K1_sketchbook.jpg",
+    "duration": 10,
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "output": "tracks/track3_omni_hybrid/clips/clip1_blueprint_to_sketch.mp4"
+  },
+  {
+    "prompt": "Continuous side-tracking shot from the first frame to the final frame. The 2D watercolor pelican pedals left-to-right as the flat paper hills unfold into a sunlit 3D Mediterranean coastal promenade and the character becomes a painted cel-shaded 3D pelican.",
+    "first_frame": "tracks/track3_omni_hybrid/keyframes/K1_sketchbook.jpg",
+    "last_frame": "tracks/track3_omni_hybrid/keyframes/K2_ghibli_coast.jpg",
+    "duration": 10,
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "output": "tracks/track3_omni_hybrid/clips/clip2_sketch_to_coast.mp4"
+  },
+  {
+    "prompt": "Continuous tracking shot from the first frame to the final frame. A neon cyan and amber glitch wave transitions the sunlit coast into a nocturnal rainstorm as the painted pelican and vintage bicycle morph into wet photorealistic feathers, glowing cyan visor goggles, and a neon-rimmed carbon bike splashing through asphalt puddles.",
+    "first_frame": "tracks/track3_omni_hybrid/keyframes/K2_ghibli_coast.jpg",
+    "last_frame": "tracks/track3_omni_hybrid/keyframes/K3_cyber_rain.jpg",
+    "duration": 10,
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "output": "tracks/track3_omni_hybrid/clips/clip3_coast_to_cyber.mp4"
+  },
+  {
+    "prompt": "Continuous tracking shot from the first frame to the final frame. The rain-soaked cyber pelican launches airborne off the wet street into a starlit indigo nebula while folding into an ivory-and-gold-foil origami pelican with spread origami wings and golden astrolabe wheels surrounded by paper cranes, sky lanterns, and luminous portal rings.",
+    "first_frame": "tracks/track3_omni_hybrid/keyframes/K3_cyber_rain.jpg",
+    "last_frame": "tracks/track3_omni_hybrid/keyframes/K4_astral_origami.jpg",
+    "duration": 10,
+    "resolution": "1080p",
+    "aspect_ratio": "16:9",
+    "output": "tracks/track3_omni_hybrid/clips/clip4_cyber_to_origami.mp4"
+  }
+]

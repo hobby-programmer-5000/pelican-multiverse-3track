@@ -1,0 +1,13 @@
+{
+  "name": "pelican-multiverse-3track",
+  "version": "1.0.0",
+  "private": true,
+  "description": "5-dimension Pelican-on-a-Bicycle 40s short film implemented across three tracks: Three.js WebGL2/GLSL, Pure Blender 5.3 EEVEE Next, and Gemini Nano Banana 2.1 + Omni 1.2 Flash.",
+  "license": "MIT",
+  "dependencies": {
+    "three": "^0.184.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.59.0"
+  }
+}
